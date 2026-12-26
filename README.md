@@ -98,3 +98,10 @@ Front-End Engineer
 ### ⭐ Star this repository if you found it useful!
 
 </div>
+
+<!-- rezaian-dev:shared-conventions -->
+
+## Repository conventions
+
+Shared editor, structure, quality and commit guidelines are documented in [CONTRIBUTING.md](CONTRIBUTING.md). Domain-specific content, licenses and existing public link restrictions remain unchanged.
+<!-- /rezaian-dev:shared-conventions -->
